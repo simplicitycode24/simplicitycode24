@@ -5,7 +5,7 @@
 
 <h3>🎧 Audio-Synthese · Binaurale Beats · Portable Windows-Tools</h3>
 
-<p>Fokus auf präzise Klangsynthese, echte Stereo-Kanaltrennung (<code>48 kHz Web Audio API</code>) und schlanke, eigenständige Windows-Tools ohne Installations-Overhead.</p>
+<p>Fokus auf präzise Klangsynthese, echte Stereo-Kanaltrennung (48 kHz Web Audio API) und schlanke, eigenständige Windows-Tools ohne Installations-Overhead.</p>
 
 <p>
   <kbd>💻 Windows 10 / 11</kbd>  
