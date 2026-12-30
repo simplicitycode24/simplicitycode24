@@ -1,6 +1,6 @@
 <div align="center">
 <a href="https://github.com/simplicitycode24/HemiSync-Synthesizer">
-  <img src="[DEINE_BILD_URL_HIER_EINFUEGEN](https://github.com/user-attachments/assets/72b08485-2cda-4c79-a2d5-4f888cda49cf)" alt="Hemi_Sync Banner" width="100%">
+  <img src="https://github.com/user-attachments/assets/72b08485-2cda-4c79-a2d5-4f888cda49cf" alt="Hemi_Sync Banner" width="100%">
 </a>
 
 <h3>🎧 Audio-Synthese · Binaurale Beats · Portable Windows-Tools</h3>
