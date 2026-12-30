@@ -8,10 +8,10 @@
 <p>Fokus auf präzise Klangsynthese, echte Stereo-Kanaltrennung (<code>48 kHz Web Audio API</code>) und schlanke, eigenständige Windows-Tools ohne Installations-Overhead.</p>
 
 <p>
-  <img src="https://img.shields.io/badge/Platform-Windows_10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-  <img src="https://img.shields.io/badge/PowerShell-5.1%2B-1a261f?style=for-the-badge&logo=powershell&logoColor=00ff66" alt="PowerShell">
-  <img src="https://img.shields.io/badge/Audio_Engine-48_kHz_Web_Audio-0d1117?style=for-the-badge&logo=html5&logoColor=00ff66" alt="Web Audio API">
-  <img src="https://img.shields.io/badge/Synthesizer-JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00ff66" alt="JavaScript">
+  <kbd>💻 Windows 10 / 11</kbd>  
+  <kbd>⚡ PowerShell 5.1+</kbd>  
+  <kbd>🎛️ 48 kHz Web Audio API</kbd>  
+  <kbd>📜 JavaScript</kbd>
 </p>
 
 <hr>
