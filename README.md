@@ -24,7 +24,7 @@
 
 <p>
   <a href="https://github.com/simplicitycode24/HemiSync-Synthesizer/releases/latest">
-    <img src="https://img.shields.io/badge/Download-Windows_.exe_(v1.0.1)-28a745?style=for-the-badge&logo=windows&logoColor=white" alt="Download Release">
+    <img src="https://img.shields.io/badge/Download-Windows_.exe_(v1.0.2)-28a745?style=for-the-badge&logo=windows&logoColor=white" alt="Download Release">
   </a>
 </p>
 
